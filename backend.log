@@ -1,0 +1,16 @@
+INFO:     Started server process [5060]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:51974 - "GET /api/jira/comments?project=&user= HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51990 - "GET /api/jira/status-changes?project=&user= HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51962 - "GET /api/tickets HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51998 - "GET /api/gitlab/merge-requests?author= HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51974 - "GET /api/jira/comments?project=&user= HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51990 - "GET /api/tickets HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52000 - "GET /api/jira/status-changes?project=&user= HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52004 - "GET /api/gitlab/merge-requests?author= HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [5060]
